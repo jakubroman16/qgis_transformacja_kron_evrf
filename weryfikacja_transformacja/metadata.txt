@@ -1,0 +1,13 @@
+[general]
+name=KRON -> EVRF (Weryfikacja i Transformacja)
+qgisMinimumVersion=3.34
+qgisMaximumVersion=3.99
+description=Weryfikacja zgodności oraz transformacja wysokościowa rastrów NMT między układami PL-KRON86-NH i PL-EVRF2007-NH.
+version=1.1.0
+author=Jakub Roman
+email=
+about=Wtyczka do QGIS umożliwiająca weryfikację par rastrów NMT przed (PL-KRON86-NH) i po transformacji (PL-EVRF2007-NH) z automatycznym parowaniem przestrzennym, po godle arkusza lub po nazwie, a także wykonywanie transformacji wysokościowej na podstawie rastra różnic (próbkowanie biliniowe lub najbliższy sąsiad) z zapisem plików evrf_nmt_*.tif.
+category=Raster
+icon=icon.svg
+experimental=False
+deprecated=False
