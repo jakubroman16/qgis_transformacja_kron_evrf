@@ -1,0 +1,1 @@
+# qgis_transformacja_kron_evrf
